@@ -1,7 +1,8 @@
 <p align="center"><img src="assets/icon.png" width="116" alt="Иконка FlexDown"></p>
 <h1 align="center">FlexDown</h1>
 <p align="center">Загрузки видео и аудио из строки меню macOS</p>
-<p align="center"><strong><a href="https://github.com/and-ray-m/FlexDown.app/releases/download/v0.2.0/FlexDown-0.2.0.dmg">Скачать FlexDown 0.2.0 для Mac</a></strong> · <a href="INSTALL.md">Установка</a> · <a href="CHANGELOG.md">Что нового</a></p>
+<p align="center"><strong><a href="https://github.com/and-ray-m/FlexDown.app/releases/download/v0.3.4/FlexDown-0.3.4.dmg">Скачать FlexDown 0.3.4 для Mac</a></strong> · <a href="INSTALL.md">Установка</a> · <a href="CHANGELOG.md">Что нового</a></p>
+<p align="center"><strong><a href="https://github.com/and-ray-m/FlexDown.app/releases/tag/windows-v0.3.4">FlexDown 0.3.4 для Windows x64</a></strong></p>
 
 **Apple Silicon · macOS 26 или новее.** При первом запуске FlexDown сам скачает недостающие компоненты. Терминал и Homebrew не нужны. Приложение без нотарификации Apple. Перед первым запуском прочитайте [инструкцию](INSTALL.md).
 
